@@ -1498,7 +1498,7 @@
                     // Volledig ingevulde card
                     card.className = 'bijeenkomst-card';
                     const momentenHTML = b.momenten.map(moment => {
-                        const status = moment.datum ? getStatus(moment) : 'binnenkort';
+                        const status = moment.datum ? getStatus(moment) : (moment.status || 'binnenkort');
                         const labels = { vol: 'Vol', beschikbaar: 'Beschikbaar', 'bijna-vol': 'Bijna vol', binnenkort: 'Binnenkort', geweest: 'Geweest' };
                         return `
                             <div class="groep-moment">
