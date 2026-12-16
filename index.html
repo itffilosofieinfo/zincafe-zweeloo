@@ -392,21 +392,32 @@
  line-height:1.6;
 }
  .vragen-grid{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ display:flex;
+ flex-direction:column;
  gap:1rem;
  margin-top:2rem;
+ max-width:680px;
 }
  .vraag-item{
  background:white;
  border-radius:10px;
  padding:1.1rem 1.3rem;
- font-style:italic;
- color:var(--text-mid);
  font-size:1rem;
  box-shadow:var(--shadow-sm);
  border-left:3px solid var(--oranje);
  line-height:1.5;
+ display:flex;
+ gap:1rem;
+ align-items:flex-start;
+}
+ .vraag-nummer{
+ flex-shrink:0;
+ width:1.6rem;
+ font-weight:700;
+ font-family:'Playfair Display',serif;
+ color:var(--oranje);
+ font-size:1.1rem;
+ padding-top:0.1rem;
 }
  .faq-item-toggle{
  border-bottom:1px solid rgba(0,0,0,0.08);
@@ -1081,14 +1092,81 @@
         <section class="groen-zacht fade-in">
             <div class="section-inner">
                 <h2>Waar praten we over?</h2>
-                <p style="max-width:580px;">Geen abstracte theorie, maar vragen die je zelf herkent. Een kleine greep:</p>
+                <p style="max-width:580px; margin-bottom:2rem;">Elke avond staat één vraag centraal. We beginnen bij je eigen leven en onderzoeken samen wat we eigenlijk bedoelen.</p>
                 <div class="vragen-grid">
-                    <div class="vraag-item">Zin krijgen of zin geven — wat maakt het leven de moeite waard?</div>
-                    <div class="vraag-item">Gebeurtenissen die alles anders maken — wat was jouw moment?</div>
-                    <div class="vraag-item">Wat betekent het om een persoon te zijn — wie ben jij?</div>
-                    <div class="vraag-item">Is er meer tussen hemel en aarde — waarop bouw jij je leven?</div>
-                    <div class="vraag-item">Geluk of gelukt — valt geluk je toe, of zoek je het?</div>
+                    <div class="vraag-item">
+                        <div class="vraag-nummer">1</div>
+                        <div>
+                            <strong>Zin krijgen of zin geven</strong>
+                            <p style="margin:0.3rem 0 0.4rem 0; color:var(--text-mid);">Wat maakt het leven de moeite waard? Valt zin je toe, of geef je die zelf?</p>
+                            <p style="margin:0; font-size:0.85rem; color:var(--oranje-donker); font-style:italic;">We onderzoeken: is zin iets wat je krijgt of iets wat je geeft?</p>
+                        </div>
+                    </div>
+                    <div class="vraag-item">
+                        <div class="vraag-nummer">2</div>
+                        <div>
+                            <strong>Gebeurtenissen die alles anders maken</strong>
+                            <p style="margin:0.3rem 0 0.4rem 0; color:var(--text-mid);">Er zijn momenten die alles veranderen. Wat was jouw moment?</p>
+                            <p style="margin:0; font-size:0.85rem; color:var(--oranje-donker); font-style:italic;">We onderzoeken: wanneer is een gebeurtenis een keerpunt?</p>
+                        </div>
+                    </div>
+                    <div class="vraag-item">
+                        <div class="vraag-nummer">3</div>
+                        <div>
+                            <strong>Wat betekent het om een persoon te zijn</strong>
+                            <p style="margin:0.3rem 0 0.4rem 0; color:var(--text-mid);">Wie ben jij, als je alle rollen even wegdenkt?</p>
+                            <p style="margin:0; font-size:0.85rem; color:var(--oranje-donker); font-style:italic;">We onderzoeken: wat maakt iemand een persoon?</p>
+                        </div>
+                    </div>
+                    <div class="vraag-item">
+                        <div class="vraag-nummer">4</div>
+                        <div>
+                            <strong>Is er meer tussen hemel en aarde</strong>
+                            <p style="margin:0.3rem 0 0.4rem 0; color:var(--text-mid);">Waarop bouw jij je leven, en wat draagt je als het moeilijk wordt?</p>
+                            <p style="margin:0; font-size:0.85rem; color:var(--oranje-donker); font-style:italic;">We onderzoeken: wanneer is iets een fundament voor je leven?</p>
+                        </div>
+                    </div>
+                    <div class="vraag-item">
+                        <div class="vraag-nummer">5</div>
+                        <div>
+                            <strong>Geluk of gelukt</strong>
+                            <p style="margin:0.3rem 0 0.4rem 0; color:var(--text-mid);">Valt geluk je toe, of zoek je het zelf?</p>
+                            <p style="margin:0; font-size:0.85rem; color:var(--oranje-donker); font-style:italic;">We onderzoeken: wanneer noemen we iets geluk, en wanneer gelukt?</p>
+                        </div>
+                    </div>
                 </div>
+            </div>
+        </section>
+
+        <!-- ── HOE VERLOOPT HET GESPREK (beige) ── -->
+        <section class="beige fade-in">
+            <div class="section-inner">
+                <h2>Hoe verloopt het gesprek?</h2>
+                <p style="max-width:580px; margin:0 auto 2rem;">Een gesprek over zin kan snel algemeen worden. Daarom beginnen we steeds bij iets echts:</p>
+                <div style="max-width:640px; margin:0 auto; display:flex; flex-direction:column; gap:1.25rem;">
+                    <div style="display:flex; gap:1.25rem; align-items:flex-start;">
+                        <span style="flex-shrink:0; width:2.2rem; height:2.2rem; border-radius:50%; background:var(--oranje); color:white; font-weight:700; font-family:'Playfair Display',serif; display:flex; align-items:center; justify-content:center;">1</span>
+                        <div>
+                            <strong>Een ervaring.</strong>
+                            <span style="color:var(--text-mid);"> In tweetallen vertel je een moment uit je eigen leven dat bij de vraag past.</span>
+                        </div>
+                    </div>
+                    <div style="display:flex; gap:1.25rem; align-items:flex-start;">
+                        <span style="flex-shrink:0; width:2.2rem; height:2.2rem; border-radius:50%; background:var(--oranje); color:white; font-weight:700; font-family:'Playfair Display',serif; display:flex; align-items:center; justify-content:center;">2</span>
+                        <div>
+                            <strong>Een voorbeeld.</strong>
+                            <span style="color:var(--text-mid);"> De groep kiest één ervaring en onderzoekt die. We stellen eerst alleen vragen om te begrijpen wat er gebeurde.</span>
+                        </div>
+                    </div>
+                    <div style="display:flex; gap:1.25rem; align-items:flex-start;">
+                        <span style="flex-shrink:0; width:2.2rem; height:2.2rem; border-radius:50%; background:var(--oranje); color:white; font-weight:700; font-family:'Playfair Display',serif; display:flex; align-items:center; justify-content:center;">3</span>
+                        <div>
+                            <strong>Het begrip.</strong>
+                            <span style="color:var(--text-mid);"> Daarna kijken we wat er in dat voorbeeld waar moet zijn en of dat ook geldt in andere ervaringen. Zo komen we samen tot een antwoord waar iedereen zich in kan vinden, of ontdekken we waar het begrip ophoudt.</span>
+                        </div>
+                    </div>
+                </div>
+                <p style="max-width:580px; margin:2rem auto 0; font-style:italic; color:var(--text-mid); text-align:center;">Je hoeft je niet voor te bereiden en niemand hoeft iets te verdedigen. Je bepaalt zelf wat je deelt. Luisteren telt net zo goed als spreken.</p>
             </div>
         </section>
 
