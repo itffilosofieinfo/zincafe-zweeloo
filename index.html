@@ -1587,8 +1587,6 @@
                     }).join('');
                     card.innerHTML = `
                         <h3>${b.nummer}. ${b.titel}</h3>
-                        ${b.tagline ? `<p style="font-style:italic;color:var(--oranje-donker);margin-bottom:0.5rem;font-size:0.95rem;">${b.tagline}</p>` : ''}
-                        ${b.beschrijving ? `<p class="thema-beschrijving">${b.beschrijving}</p>` : ''}
                         <div class="groep-momenten">${momentenHTML}</div>`;
                 } else {
                     // Placeholder
